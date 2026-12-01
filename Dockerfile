@@ -13,10 +13,18 @@ RUN npm ci
 FROM node:22-alpine AS build
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
+
+# Public browser configuration is embedded by Next.js at build time. These are
+# not secrets; server-only secrets stay out of the build entirely.
+ARG NEXT_PUBLIC_SUPABASE_URL=""
+ARG NEXT_PUBLIC_SUPABASE_ANON_KEY=""
+ENV NEXT_PUBLIC_SUPABASE_URL=$NEXT_PUBLIC_SUPABASE_URL
+ENV NEXT_PUBLIC_SUPABASE_ANON_KEY=$NEXT_PUBLIC_SUPABASE_ANON_KEY
+
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-# The build must not depend on secrets. Pages are rendered on demand, so an
-# empty environment still produces a working image.
+# Build without server secrets. Pages are rendered on demand, and empty public
+# values still produce a working welcome screen.
 RUN npm run build
 
 FROM node:22-alpine AS runner

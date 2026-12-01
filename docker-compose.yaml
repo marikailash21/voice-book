@@ -10,7 +10,12 @@
 # ---------------------------------------------------------------------------
 services:
   voicebook:
-    build: .
+    build:
+      context: .
+      args:
+        # Public browser values are embedded at build time; they are not secrets.
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
     image: voicebook:local
     container_name: voicebook
     ports:
