@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>VoiceBook — Secondary Stacked Logo (Light)</title>
+  <defs>
+    <style>
+      .book-page { fill: none; stroke: #087F70; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+      .book-outline { fill: none; stroke: #087F70; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+      .mic-head { fill: #087F70; }
+      .sound-wave { fill: none; stroke: #F2A541; stroke-width: 10; stroke-linecap: round; }
+      .ribbon { fill: #F2A541; }
+      .text-voice { fill: #087F70; font-family: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-weight: 800; }
+      .text-book { fill: #F2A541; font-family: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-weight: 800; }
+      .tagline { fill: #172D35; font-family: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; font-weight: 500; }
+    </style>
+  </defs>
+
+  <!-- Open Accounting Book -->
+  <g transform="translate(40, 40)">
+    <!-- Left page -->
+    <path class="book-page" d="M80 150 Q100 120 130 150 L160 190 Q130 220 80 190 Z" />
+    <!-- Right page -->
+    <path class="book-page" d="M190 150 Q170 120 130 150 L100 190 Q130 220 190 190 Z" />
+    <!-- Book spine/cover outline -->
+    <path class="book-outline" d="M80 150 Q40 190 80 230" />
+    <path class="book-outline" d="M190 150 Q230 190 190 230" />
+    <!-- Microphone stand -->
+    <rect x="122" y="230" width="22" height="42" rx="11" fill="#087F70" />
+    <!-- Microphone head -->
+    <circle cx="133" cy="215" r="28" class="mic-head" />
+    <!-- Sound waves left -->
+    <path class="sound-wave" d="M80 205 Q70 195 60 205" />
+    <path class="sound-wave" d="M65 195 Q55 185 45 195" opacity="0.6" />
+    <!-- Sound waves right -->
+    <path class="sound-wave" d="M190 205 Q200 195 210 205" />
+    <path class="sound-wave" d="M205 195 Q215 185 225 195" opacity="0.6" />
+    <!-- Bookmark ribbon -->
+    <path class="ribbon" d="M170 205 L195 205 L192 230 L182 230 Z" />
+    <path class="ribbon" d="M183 205 L183 240" stroke="#D6A12E" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- Wordmark -->
+  <text x="40" y="370" class="text-voice" font-size="150" letter-spacing="-3">Voice</text>
+  <text x="380" y="370" class="text-book" font-size="150" letter-spacing="-3">Book</text>
+
+  <!-- Tagline -->
+  <text x="40" y="430" class="tagline" font-size="48">Your Business. Your Voice. Your Books.</text>
+</svg>

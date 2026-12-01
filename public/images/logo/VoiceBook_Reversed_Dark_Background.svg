@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+    <title>VoiceBook</title><rect width="1200" height="330" rx="20" fill="#087F70"/>
+
+    <g transform="translate(20,32) scale(1.18)">
+      
+    <path d="M34 48 Q42 26 62 26 H178 Q198 26 206 48 L214 66 Q216 80 202 84 Q190 86 182 74 Q174 88 160 88 Q146 88 138 74 Q130 88 116 88 Q102 88 94 74 Q86 88 72 88 Q58 88 50 74 Q42 86 28 84 Q14 82 18 66 Z" fill="#FFFFFF"/>
+    <path d="M70 27 H100 L91 83 Q82 91 70 86 Q57 82 59 69 Z" fill="#F2A541"/>
+    <path d="M140 27 H170 L181 69 Q183 82 170 86 Q158 91 149 83 Z" fill="#F2A541"/>
+    
+      <path d="M32 91 V174 Q32 181 40 181 H200 Q208 181 208 174 V91" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M36 171 Q78 151 120 184 Q162 151 204 171" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M120 184 V195" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+      <path d="M161 179 V211 L177 201 L193 211 V176" fill="#F2A541"/>
+      <rect x="101" y="101" width="38" height="61" rx="19" fill="#087F70"/>
+      <path d="M91 137 Q91 169 120 169 Q149 169 149 137" fill="none" stroke="#087F70" stroke-width="7" stroke-linecap="round"/>
+      <path d="M120 169 V181 M104 184 H136" stroke="#087F70" stroke-width="7" stroke-linecap="round"/>
+      <path d="M75 117 V145 M62 126 V138 M165 117 V145 M178 126 V138" stroke="#F2A541" stroke-width="7" stroke-linecap="round"/>
+    </g>
+<path d="M315 62 V270" stroke="#70B8AC" stroke-width="4" stroke-linecap="round"/>
+<text x="365" y="175" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="750" letter-spacing="-2">
+    <tspan fill="#FFFFFF">Voice</tspan><tspan fill="#F2A541">Book</tspan></text>
+<text x="370" y="235" font-family="Inter, Arial, sans-serif" font-size="31" fill="#FFFFFF">Your Business. Your Voice. Your Books.</text></svg>

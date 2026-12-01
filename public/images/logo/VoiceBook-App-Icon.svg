@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>VoiceBook — App Icon (Square)</title>
+  <defs>
+    <style>
+      .bg { fill: #087F70; }
+      .book-page { fill: none; stroke: #FFFFFF; stroke-width: 32; stroke-linecap: round; stroke-linejoin: round; }
+      .book-outline { fill: none; stroke: #FFFFFF; stroke-width: 24; stroke-linecap: round; stroke-linejoin: round; }
+      .mic-head { fill: #FFFFFF; }
+      .sound-wave { fill: none; stroke: #F2A541; stroke-width: 24; stroke-linecap: round; }
+      .ribbon { fill: #F2A541; }
+    </style>
+  </defs>
+
+  <!-- Dark teal background with rounded corners -->
+  <rect class="bg" width="1024" height="1024" rx="240" />
+
+  <!-- Open Accounting Book -->
+  <g transform="translate(50, 50)">
+    <!-- Left page -->
+    <path class="book-page" d="M100 180 Q120 140 160 180 L200 230 Q160 260 100 230 Z" />
+    <!-- Right page -->
+    <path class="book-page" d="M240 180 Q200 140 160 180 L120 230 Q160 260 240 230 Z" />
+    <!-- Book spine/cover outline -->
+    <path class="book-outline" d="M100 180 Q50 230 100 280" />
+    <path class="book-outline" d="M240 180 Q290 230 240 280" />
+    <!-- Microphone stand -->
+    <rect x="155" y="280" width="26" height="52" rx="13" fill="#FFFFFF" />
+    <!-- Microphone head -->
+    <circle cx="168" cy="268" r="34" class="mic-head" />
+    <!-- Sound waves left -->
+    <path class="sound-wave" d="M100 255 Q90 245 80 255" />
+    <path class="sound-wave" d="M82 245 Q70 235 55 245" opacity="0.6" />
+    <!-- Sound waves right -->
+    <path class="sound-wave" d="M240 255 Q250 245 260 255" />
+    <path class="sound-wave" d="M258 245 Q270 235 285 245" opacity="0.6" />
+    <!-- Bookmark ribbon -->
+    <path class="ribbon" d="M210 255 L240 255 L238 285 L230 285 Z" />
+    <path class="ribbon" d="M235 255 L235 300" stroke="#D6A12E" stroke-width="16" stroke-linecap="round" />
+  </g>
+</svg>

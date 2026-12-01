@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>VoiceBook — Favicon 32x32</title>
+  <defs>
+    <style>
+      .bg { fill: #087F70; }
+      .book-page { fill: none; stroke: #FFFFFF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .book-outline { fill: none; stroke: #FFFFFF; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .mic-head { fill: #FFFFFF; }
+      .sound-wave { fill: none; stroke: #F2A541; stroke-width: 2; stroke-linecap: round; }
+      .ribbon { fill: #F2A541; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="32" height="32" rx="6" />
+
+  <!-- Open Accounting Book -->
+  <g transform="translate(2, 2)">
+    <!-- Left page -->
+    <path class="book-page" d="M3 6 Q4 5 5 6 L6 8 Q5 9 3 8 Z" />
+    <!-- Right page -->
+    <path class="book-page" d="M7 6 Q6 5 5 6 L4 8 Q5 9 7 8 Z" />
+    <!-- Book outline -->
+    <path class="book-outline" d="M3 6 Q2 8 3 9" />
+    <path class="book-outline" d="M7 6 Q8 8 7 9" />
+    <!-- Mic stand -->
+    <rect x="4.5" y="9" width="2" height="2.5" rx="1" fill="#FFFFFF" />
+    <!-- Mic head -->
+    <circle cx="5.5" cy="8" r="1.5" class="mic-head" />
+    <!-- Sound waves -->
+    <path class="sound-wave" d="M3 7.5 Q2.5 7 2 7.5" />
+    <path class="sound-wave" d="M7 7.5 Q7.5 7 8 7.5" />
+    <!-- Ribbon -->
+    <path class="ribbon" d="M6.5 7.5 L7.5 7.5 L7.4 8.5 L6.9 8.5 Z" />
+  </g>
+</svg>
